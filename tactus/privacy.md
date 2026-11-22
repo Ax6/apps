@@ -1,6 +1,6 @@
 # Woodblock privacy policy
 
-Last updated November 21, 2026
+Last updated November 22, 2026
 
 Woodblock doesn't collect any data. It has no account, no ads, no analytics and no tracking, and it doesn't send anything to us. It doesn't use the camera or your location. It uses the microphone only while listening is on, as described below.
 
@@ -40,7 +40,7 @@ Woodblock Practice is sold through the App Store. Apple handles the payment, and
 
 ## Keeping and deleting your data
 
-Everything stays until you delete it. Recordings are deleted in Practice. Deleting a song, setlist or lesson in Woodblock also deletes it from your other devices through iCloud. Deleting the app removes what Woodblock stored on your device, recordings included, and the copy in iCloud stays until you delete it: in the Settings app, tap your name, then iCloud, open your iCloud storage and choose Woodblock. If you back up your device, the backup includes Woodblock's data, as it does for your other apps.
+Everything stays until you delete it. Recordings are deleted in Practice, and Clear practice log, at the end of Practice, deletes the whole log. Clearing the log, or deleting a song, setlist or lesson in Woodblock, also deletes it from your other devices and from iCloud. Deleting the app removes what Woodblock stored on your device, recordings included, and the copy in iCloud stays until you delete it: in the Settings app, tap your name, then iCloud, open your iCloud storage and choose Woodblock. If you back up your device, the backup includes Woodblock's data, as it does for your other apps.
 
 To stop syncing, turn Woodblock off in the list of apps that use iCloud, under your name and iCloud in the Settings app. To take back the microphone, turn Woodblock off under Privacy & Security, then Microphone, in the Settings app. The click keeps playing without listening, and nothing new is recorded.
 
