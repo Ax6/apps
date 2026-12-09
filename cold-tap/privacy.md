@@ -22,6 +22,10 @@ Motion & Fitness is used only to count 30 steps on the screen that opens after a
 
 If you set an alarm to ring before calendar events, Brrring reads the titles and start times of events in the calendars you pick, on your iPhone, to work out when to ring. It never changes your calendar and doesn't keep a copy of your events.
 
+## Notifications
+
+If an alarm repeats by rota, by dates or from your calendar, Brrring asks to send notifications. It uses them for one thing: if the app hasn't run for 12 days, a notification on your iPhone asks you to open it so the next two weeks of rings get set. Brrring also uses the time iOS gives apps in the background to set those rings itself. Neither sends anything anywhere.
+
 ## Alarms, the widget and the Lock Screen
 
 Brrring's alarms are set with iPhone's own alarm system, so they ring when the app is closed. The Lock Screen and Dynamic Island show an alarm's label while it rings. The widget shows your next ring from Brrring on your iPhone.
@@ -34,7 +38,7 @@ The unlock is sold through the App Store. Apple handles the payment, and Brrring
 
 Everything stays until you delete it. Deleting an alarm in Brrring deletes it and its rings. Deleting the app removes everything Brrring stored. If you back up your iPhone, the backup includes Brrring's data, as it does for your other apps.
 
-To take back the microphone, camera, motion or calendar, turn Brrring off for each under Privacy & Security in the Settings app. Alarms keep ringing, and Brrring says on screen which proofs can't work until it's back on. You can always let yourself off an alarm by holding "Can't today?" for a full minute.
+To take back the microphone, camera, motion or calendar, turn Brrring off for each under Privacy & Security in the Settings app. Alarms keep ringing, and Brrring says on screen which proofs can't work until it's back on. Alarms set from your calendar are the exception: without the calendar they have nothing to ring for, and Brrring says so on its first screen. Notifications can be turned off under Notifications in the Settings app. You can always let yourself off an alarm by holding "Can't today?" for a full minute.
 
 ## Children
 

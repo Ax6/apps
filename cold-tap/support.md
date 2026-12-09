@@ -16,7 +16,9 @@ Email [floorapps@icloud.com](mailto:floorapps@icloud.com) with Brrring in the su
 
 **Why does Brrring ask for the microphone?** To hear the sound you chose. It asks the first time you tap Try it, and listens only during Try it and after an alarm that stops for a sound. It listens on your iPhone and records nothing, as the [privacy policy](privacy) says. If you said no, turn Brrring on under Privacy & Security, then Microphone, in the Settings app.
 
-**How do rotas work?** With the unlock, choose Rota under Repeat, pick a pattern like 4 on, 4 off or 2-2-3, or make your own, and give each shift its time. Brrring sets two weeks of rings at a time and tops them up when you open it.
+**How do rotas work?** With the unlock, choose Rota under Repeat, pick a pattern like 4 on, 4 off or 2-2-3, or make your own, and give each shift its time. Brrring sets two weeks of rings at a time and tops them up when you open it, or in the background when iOS lets it. If it hasn't run for 12 days, a notification asks you to open it.
+
+**How do calendar alarms work?** With the unlock, choose Calendar under Repeat, type a word from your shift events' titles, like Night or N, pick how long before the start it rings, and choose the calendars to read. Brrring lists the events it found so you can check. All-day events are left out, because they have no start time to ring before. Moved or new events are picked up the next time Brrring runs. Brrring only reads your calendars and never changes them.
 
 **What does a nap stop for?** The same thing as the alarm that rang last, with the same sound.
 
