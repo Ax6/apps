@@ -1,0 +1,25 @@
+# Brrring support
+
+Email [floorapps@icloud.com](mailto:floorapps@icloud.com) with Brrring in the subject, and say which iPhone you have. A screenshot helps if something looks wrong.
+
+## Common questions
+
+**What's free?** As many plain alarms as you like, once or on the days you pick, with any label and sound, and skipping single rings. One alarm can also stop only when it hears the running tap. The unlock adds every proof on every alarm (the tap on more alarms, the toothbrush or shaver, the hair dryer, 30 steps, a barcode and three sums, and more than one sound on an alarm), rotas and dates, calendar rules, naps and the widget. You pay once, with no subscription, and Family Sharing is included.
+
+**Will it ring if the app is closed, or on silent?** Yes. Brrring sets real iPhone alarms, so they ring through Silent mode and Focus with the app swiped away. Nothing has to stay open overnight. If the first screen says Brrring can't ring, alarms are off for it: turn them on in the Settings app under Apps, then Brrring.
+
+**I pressed Stop and it rang again.** That's the point. On an alarm that stops for something, Stop only quiets that ring, and it rings again 2 minutes later. Tap I'm up instead, then run the tap (or do whatever the alarm stops for), and it stops for good.
+
+**I can't do the proof today.** On the screen that opens with I'm up, hold "Can't today?" for a full minute and it lets you off. It's always there, free.
+
+**It doesn't hear my tap.** Use Try it in the place the phone will sit when the alarm rings, usually the bathroom shelf or beside the sink, and run the cold tap fully. If it says too faint, move the phone closer and try again. Talking or brushing your teeth by hand over the tap is fine. An electric toothbrush right next to the phone can drown the tap out, so with the unlock you can pick the toothbrush as well, and either sound fills the glass.
+
+**Why does Brrring ask for the microphone?** To hear the sound you chose. It asks the first time you tap Try it, and listens only during Try it and after an alarm that stops for a sound. It listens on your iPhone and records nothing, as the [privacy policy](privacy) says. If you said no, turn Brrring on under Privacy & Security, then Microphone, in the Settings app.
+
+**How do rotas work?** With the unlock, choose Rota under Repeat, pick a pattern like 4 on, 4 off or 2-2-3, or make your own, and give each shift its time. Brrring sets two weeks of rings at a time and tops them up when you open it.
+
+**What does a nap stop for?** The same thing as the alarm that rang last, with the same sound.
+
+**I bought the unlock on another iPhone.** Tap the gear on the first screen, then Restore purchase.
+
+Read the [privacy policy](privacy).
