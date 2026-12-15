@@ -12,7 +12,7 @@ Your alarms are stored on your iPhone: their times, labels, sounds, repeats, rot
 
 Brrring asks for the microphone the first time you tap Try it on a sound, never before. It uses the microphone only while Try it is listening, and on the screen that opens after an alarm that stops for a sound, until the sound is heard or you let yourself off.
 
-What the microphone hears goes to Apple's built-in sound classifier on your iPhone, which says whether it sounds like a running tap, a toothbrush or shaver, or a hair dryer. Brrring counts the seconds it hears your sound and nothing else. No audio is recorded, kept or sent anywhere.
+What the microphone hears goes to two sound classifiers on your iPhone, Apple's built-in one and Brrring's own, which say whether it sounds like a running tap, a shower, a toothbrush or shaver, or a kettle. Brrring counts the seconds it hears your sound and nothing else. No audio is recorded, kept or sent anywhere.
 
 ## The camera, motion and calendar
 
