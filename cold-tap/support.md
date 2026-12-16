@@ -4,7 +4,7 @@ Email [floorapps@icloud.com](mailto:floorapps@icloud.com) with Brrring in the su
 
 ## Common questions
 
-**What's free?** As many alarms as you like, once, on the weekdays you pick or on chosen dates, with any label and sound. Every way to stop them is free too: the running tap, the shower, the toothbrush or shaver, the kettle, 30 steps, a barcode and three sums. So are skipping a ring and naps. The unlock adds shift rotas, calendar alarms and the widget. You pay once, with no subscription, and Family Sharing is included.
+**What's free?** As many alarms as you like, once, on the weekdays you pick, on chosen dates, by shift rota or from your calendar, with any label and sound. They can end with a plain Stop or only when Brrring hears the running tap, the shower, the toothbrush or shaver, or the kettle. Skipping a ring, naps and the widget are free too. The unlock adds ten ways to stop an alarm without sound: 30 steps, 30 shakes, 10 squats, 5 push-ups, a barcode, a place you photographed, something to find around the house, three sums, memory tiles and a sentence to type. You can try all ten before you buy. You pay once, with no subscription, and Family Sharing is included.
 
 **Will it ring if the app is closed, or on silent?** Yes. Brrring sets real iPhone alarms, so they ring through Silent mode and Focus with the app swiped away. Nothing has to stay open overnight. If the first screen says Brrring can't ring, alarms are off for it: turn them on in the Settings app under Apps, then Brrring.
 
@@ -16,13 +16,19 @@ Email [floorapps@icloud.com](mailto:floorapps@icloud.com) with Brrring in the su
 
 **It doesn't hear my kettle.** Cold water takes a minute or so to get loud, so Try it gives a kettle 2 minutes. It counts once the water rumbles or the kettle whistles. If it still says too faint, put the phone on the same counter and try again. Some quiet kettles never get loud enough, and then it can't be chosen. A loud fan or an air purifier right beside the phone can sometimes pass for one.
 
+**It doesn't recognize my place or the thing it asked for.** Hold the phone the way you did for the photo, at about the same distance, and switch on the light with the button on the camera picture if the room is dark. A place with a few distinct things in it, like a sink with a mirror, works better than a bare wall. If it keeps missing, take the photo again in the light you wake up in. For something to find, get close enough that it fills the square, or tap Ask for something else.
+
+**It doesn't count my squats, shakes or push-ups.** For squats, hold the phone flat to your chest and go all the way down and up. For shakes, shake it hard, back and forth. For push-ups, lay the phone on the floor with the screen up and touch the pad with your nose at the bottom of each one. If exercise isn't safe for you, pick another way.
+
+**Why does Brrring ask for the camera?** To look for the barcode, the place or the thing your alarm asks for. It asks the first time you set one up or try it. It looks on your iPhone and sends nothing.
+
 **Why does Brrring ask for the microphone?** To hear the sound you chose. It asks the first time you tap Try it, and listens only during Try it and after an alarm that stops for a sound. It listens on your iPhone and records nothing, as the [privacy policy](privacy) says. If you said no, turn Brrring on under Privacy & Security, then Microphone, in the Settings app.
 
-**How do rotas work?** With the unlock, choose Rota under Repeat, pick a pattern like 4 on, 4 off or 2-2-3, or make your own, and give each shift its time. Brrring sets two weeks of rings at a time and tops them up when you open it, or in the background when iOS lets it. If it hasn't run for 12 days, a notification asks you to open it.
+**How do rotas work?** Choose Rota under Repeat, pick a pattern like 4 on, 4 off or 2-2-3, or make your own, and give each shift its time. Brrring sets two weeks of rings at a time and tops them up when you open it, or in the background when iOS lets it. If it hasn't run for 12 days, a notification asks you to open it.
 
 **What happens when I skip a ring?** Only that ring is left out, and the alarm stays on. On a weekday alarm, Brrring sets that weekday's rings twelve weeks ahead, and goes back to repeating it every week once the skip has passed and Brrring runs again, which stopping a plain alarm also does. If it hasn't run for 12 days, a notification asks you to open it.
 
-**How do calendar alarms work?** With the unlock, choose Calendar under Repeat, type a word from your shift events' titles, like Night or N, pick how long before the start it rings, and choose the calendars to read. Brrring lists the events it found so you can check. All-day events are left out, because they have no start time to ring before. Moved or new events are picked up the next time Brrring runs. Brrring only reads your calendars and never changes them.
+**How do calendar alarms work?** Choose Calendar under Repeat, type a word from your shift events' titles, like Night or N, pick how long before the start it rings, and choose the calendars to read. Brrring lists the events it found so you can check. All-day events are left out, because they have no start time to ring before. Moved or new events are picked up the next time Brrring runs. Brrring only reads your calendars and never changes them.
 
 **What does a nap stop for?** The same thing as the alarm that rang last, with the same sound.
 

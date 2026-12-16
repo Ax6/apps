@@ -1,12 +1,12 @@
 # Brrring privacy policy
 
-Last updated December 9, 2026
+Last updated December 16, 2026
 
 Brrring doesn't collect any data. It has no account, no ads, no analytics and no tracking, and it doesn't send anything to us. Everything it keeps stays on your iPhone.
 
 ## What Brrring keeps
 
-Your alarms are stored on your iPhone: their times, labels, sounds, repeats, rotas, skipped days and what each one stops for. So is the result of each Try it (which sound, whether it was heard clearly, and when), and the one barcode you scan for the barcode proof, with the name you give it. While an alarm is waiting for its proof, Brrring keeps when it rang and when it rings again, so the alarm's Stop and I'm up buttons work with the app closed.
+Your alarms are stored on your iPhone: their times, labels, sounds, repeats, rotas, skipped days and what each one stops for. So is the result of each Try it (which sound, whether it was heard clearly, and when), and the one barcode you scan for the barcode proof, with the name you give it, the one photo you take of a place an alarm sends you back to, with its name, and the sentence you write to type out. While an alarm is waiting for its proof, Brrring keeps when it rang and when it rings again, so the alarm's Stop and I'm up buttons work with the app closed.
 
 ## The microphone
 
@@ -16,9 +16,9 @@ What the microphone hears goes to two sound classifiers on your iPhone, Apple's 
 
 ## The camera, motion and calendar
 
-The camera is used only while you scan a barcode, when you set up the barcode proof and when an alarm asks for it. Brrring compares the code with the one you saved and keeps no picture.
+The camera is used only for alarms that stop for a barcode, a place or a thing to find: while you set one up, while you try it, and on the screen that opens after the alarm. Apple's image models on your iPhone do the looking. The only picture Brrring keeps is the one you take of your place. It's stored in the app on your iPhone, isn't added to Photos, and is replaced when you take a new one. Everything else the camera sees is looked at and dropped.
 
-Motion & Fitness is used only to count 30 steps on the screen that opens after an alarm that stops for steps.
+Motion & Fitness is used only to count 30 steps. For shakes, squats and push-ups, Brrring reads how the phone is moving or lying, which iPhone doesn't ask about. It does both only while you try one of these and on the screen that opens after an alarm that stops for it, and keeps only the count until you're done.
 
 If you set an alarm to ring before calendar events, Brrring reads the titles and start times of events in the calendars you pick, on your iPhone, to work out when to ring. It never changes your calendar and doesn't keep a copy of your events.
 
