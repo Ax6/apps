@@ -24,7 +24,7 @@ If you set an alarm to ring before calendar events, Brrring reads the titles and
 
 ## Notifications
 
-If an alarm repeats by rota, by dates or from your calendar, Brrring asks to send notifications. It uses them for one thing: if the app hasn't run for 12 days, a notification on your iPhone asks you to open it so the next two weeks of rings get set. Brrring also uses the time iOS gives apps in the background to set those rings itself. Neither sends anything anywhere.
+If an alarm repeats by rota, by dates or from your calendar, or you skip a ring of a weekday alarm, Brrring asks to send notifications. It uses them for one thing: if the app hasn't run for 12 days, a notification on your iPhone asks you to open it so your coming rings stay set. Brrring also uses the time iOS gives apps in the background to set those rings itself. Neither sends anything anywhere.
 
 ## Alarms, the widget and the Lock Screen
 

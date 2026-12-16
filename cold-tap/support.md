@@ -4,7 +4,7 @@ Email [floorapps@icloud.com](mailto:floorapps@icloud.com) with Brrring in the su
 
 ## Common questions
 
-**What's free?** As many plain alarms as you like, once or on the days you pick, with any label and sound, and skipping single rings. One alarm can also stop only when it hears the running tap. The unlock adds every way to stop an alarm, on every alarm (the tap on more alarms, the shower, the toothbrush or shaver, the kettle, 30 steps, a barcode and three sums, and more than one sound on an alarm), rotas and dates, calendar rules, naps and the widget. You pay once, with no subscription, and Family Sharing is included.
+**What's free?** As many alarms as you like, once, on the weekdays you pick or on chosen dates, with any label and sound. Every way to stop them is free too: the running tap, the shower, the toothbrush or shaver, the kettle, 30 steps, a barcode and three sums. So are skipping a ring and naps. The unlock adds shift rotas, calendar alarms and the widget. You pay once, with no subscription, and Family Sharing is included.
 
 **Will it ring if the app is closed, or on silent?** Yes. Brrring sets real iPhone alarms, so they ring through Silent mode and Focus with the app swiped away. Nothing has to stay open overnight. If the first screen says Brrring can't ring, alarms are off for it: turn them on in the Settings app under Apps, then Brrring.
 
@@ -12,13 +12,15 @@ Email [floorapps@icloud.com](mailto:floorapps@icloud.com) with Brrring in the su
 
 **I can't do the proof today.** On the screen that opens with I'm up, hold "Can't today?" for a full minute and it lets you off. It's always there, free.
 
-**It doesn't hear my tap.** Use Try it in the place the phone will sit when the alarm rings, usually the bathroom shelf or beside the sink, and run the cold tap fully. If it says too faint, move the phone closer and try again. Talking or brushing your teeth by hand over the tap is fine. An electric toothbrush right next to the phone can drown the tap out, so with the unlock you can pick the toothbrush as well, and either sound fills the glass.
+**It doesn't hear my tap.** Use Try it in the place the phone will sit when the alarm rings, usually the bathroom shelf or beside the sink, and run the cold tap fully. If it says too faint, move the phone closer and try again. Talking or brushing your teeth by hand over the tap is fine. An electric toothbrush right next to the phone can drown the tap out, so pick the toothbrush as well, and either sound fills the glass.
 
 **It doesn't hear my kettle.** Cold water takes a minute or so to get loud, so Try it gives a kettle 2 minutes. It counts once the water rumbles or the kettle whistles. If it still says too faint, put the phone on the same counter and try again. Some quiet kettles never get loud enough, and then it can't be chosen. A loud fan or an air purifier right beside the phone can sometimes pass for one.
 
 **Why does Brrring ask for the microphone?** To hear the sound you chose. It asks the first time you tap Try it, and listens only during Try it and after an alarm that stops for a sound. It listens on your iPhone and records nothing, as the [privacy policy](privacy) says. If you said no, turn Brrring on under Privacy & Security, then Microphone, in the Settings app.
 
 **How do rotas work?** With the unlock, choose Rota under Repeat, pick a pattern like 4 on, 4 off or 2-2-3, or make your own, and give each shift its time. Brrring sets two weeks of rings at a time and tops them up when you open it, or in the background when iOS lets it. If it hasn't run for 12 days, a notification asks you to open it.
+
+**What happens when I skip a ring?** Only that ring is left out, and the alarm stays on. On a weekday alarm, Brrring sets that weekday's rings twelve weeks ahead, and goes back to repeating it every week once the skip has passed and Brrring runs again, which stopping a plain alarm also does. If it hasn't run for 12 days, a notification asks you to open it.
 
 **How do calendar alarms work?** With the unlock, choose Calendar under Repeat, type a word from your shift events' titles, like Night or N, pick how long before the start it rings, and choose the calendars to read. Brrring lists the events it found so you can check. All-day events are left out, because they have no start time to ring before. Moved or new events are picked up the next time Brrring runs. Brrring only reads your calendars and never changes them.
 
