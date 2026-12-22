@@ -30,6 +30,8 @@ Email [floorapps@icloud.com](mailto:floorapps@icloud.com) with Brrring in the su
 
 **How do calendar alarms work?** Choose Calendar under Repeat, type a word from your shift events' titles, like Night or N, pick how long before the start it rings, and choose the calendars to read. Brrring lists the events it found so you can check. All-day events are left out, because they have no start time to ring before. Moved or new events are picked up the next time Brrring runs. Brrring only reads your calendars and never changes them.
 
+**Can I change how long a nap is?** Yes. Touch and hold a nap button on the first screen and choose Change nap length, or tap the gear and pick the button under Nap buttons. Each of the two buttons keeps its own length, anything from 1 minute to 11 hours 59 minutes. They start at 25 and 90 minutes.
+
 **What does a nap stop for?** The same thing as the alarm that rang last, with the same sound.
 
 **I bought the unlock on another iPhone.** Tap the gear on the first screen, then Restore purchase.
