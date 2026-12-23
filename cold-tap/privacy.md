@@ -1,12 +1,12 @@
 # Brrring privacy policy
 
-Last updated December 16, 2026
+Last updated December 23, 2026
 
 Brrring doesn't collect any data. It has no account, no ads, no analytics and no tracking, and it doesn't send anything to us. Everything it keeps stays on your iPhone.
 
 ## What Brrring keeps
 
-Your alarms are stored on your iPhone: their times, labels, sounds, repeats, rotas, skipped days and what each one stops for. So is the result of each Try it (which sound, whether it was heard clearly, and when, or which way without sound you finished trying, and when), and the one barcode you scan for the barcode proof, with the name you give it, the one photo you take of a place an alarm sends you back to, with its name, and the sentence you write to type out. While an alarm is waiting for its proof, Brrring keeps when it rang and when it rings again, so the alarm's Stop and I'm up buttons work with the app closed.
+Your alarms are stored on your iPhone: their times, labels, sounds, repeats, rotas, skipped days and what each one stops for. So is the result of each Try it (which sound, whether it was heard clearly, and when, or which way without sound you finished trying, and when), and the one barcode you scan for the barcode proof, with the name you give it, the one photo you take of a place an alarm sends you back to, with its name, the sentence you write to type out, and the lengths of your nap buttons. While an alarm is waiting for its proof, Brrring keeps when it rang and when it rings again, so the alarm's Stop and I'm up buttons work with the app closed.
 
 ## The microphone
 
