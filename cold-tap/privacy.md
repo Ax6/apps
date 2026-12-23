@@ -6,7 +6,7 @@ Brrring doesn't collect any data. It has no account, no ads, no analytics and no
 
 ## What Brrring keeps
 
-Your alarms are stored on your iPhone: their times, labels, sounds, repeats, rotas, skipped days and what each one stops for. So is the result of each Try it (which sound, whether it was heard clearly, and when, or which way without sound you finished trying, and when), and the one barcode you scan for the barcode proof, with the name you give it, the one photo you take of a place an alarm sends you back to, with its name, the sentence you write to type out, and the lengths of your nap buttons. While an alarm is waiting for its proof, Brrring keeps when it rang and when it rings again, so the alarm's Stop and I'm up buttons work with the app closed.
+Your alarms are stored on your iPhone: their times, labels, sounds, repeats, rotas, skipped days, what each one stops for and for how long it has to hear it. So is the result of each Try it (which sound, whether it was heard clearly, and when, or which way without sound you finished trying, and when), and the one barcode you scan for the barcode proof, with the name you give it, the one photo you take of a place an alarm sends you back to, with its name, the sentence you write to type out, and the lengths of your nap buttons. While an alarm is waiting for its proof, Brrring keeps when it rang and when it rings again, so the alarm's Stop and I'm up buttons work with the app closed.
 
 ## The microphone
 
@@ -21,6 +21,10 @@ The camera is used only for alarms that stop for a barcode, a place or a thing t
 Motion & Fitness is used only to count 30 steps. For shakes, squats and push-ups, Brrring reads how the phone is moving or lying, which iPhone doesn't ask about. It does both only while you try one of these and on the screen that opens after an alarm that stops for it, and keeps only the count until you're done.
 
 If you set an alarm to ring before calendar events, Brrring reads the titles and start times of events in the calendars you pick, on your iPhone, to work out when to ring. It never changes your calendar and doesn't keep a copy of your events.
+
+## Your music
+
+If you pick a song or an audio file as an alarm's sound, Brrring keeps a copy of the part you chose, up to 29 seconds, with the track's name. It's stored in the app on your iPhone and isn't sent anywhere. Swipe the track left on the Sound page to delete it. Brrring asks for your music library only when you tap Choose from Music, and reads only the song you pick. Choosing from Files needs no permission.
 
 ## Notifications
 
@@ -38,7 +42,7 @@ The unlock is sold through the App Store. Apple handles the payment, and Brrring
 
 Everything stays until you delete it. Deleting an alarm in Brrring deletes it and its rings. Deleting the app removes everything Brrring stored. If you back up your iPhone, the backup includes Brrring's data, as it does for your other apps.
 
-To take back the microphone, camera, motion or calendar, turn Brrring off for each under Privacy & Security in the Settings app. Alarms keep ringing, and Brrring says on screen which proofs can't work until it's back on. Alarms set from your calendar are the exception: without the calendar they have nothing to ring for, and Brrring says so on its first screen. Notifications can be turned off under Notifications in the Settings app. You can always let yourself off an alarm by holding "Can't today?" for a full minute.
+To take back the microphone, camera, motion, calendar or music library, turn Brrring off for each under Privacy & Security in the Settings app. Alarms keep ringing, and Brrring says on screen which proofs can't work until it's back on. Alarms set from your calendar are the exception: without the calendar they have nothing to ring for, and Brrring says so on its first screen. Notifications can be turned off under Notifications in the Settings app. You can always let yourself off an alarm by holding "Can't today?" for a full minute.
 
 ## Children
 
