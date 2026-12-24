@@ -36,9 +36,9 @@ Email [floorapps@icloud.com](mailto:floorapps@icloud.com) with Brrring in the su
 
 **How do I change what a nap rings with or stops for?** A nap button sets a one-time alarm like any other. Tap it in the list of alarms to change its sound, its label or what it stops for, skip it, or switch it off. The button sets that same alarm next time, with your changes. If you give the alarm another time or a repeat, it becomes an alarm of its own and the button starts a new one.
 
-**How long does it listen?** Until it has heard 20 seconds of your sound, unless you change it. Open the alarm and tap Has to hear it for, just under Stops for, to pick anything from 5 seconds to 5 minutes. Each alarm has its own.
+**How long does it listen?** Until it has heard 20 seconds of your sound, unless you change it. Open the alarm and tap Has to hear it for, just under Stops for, to pick anything from 5 seconds to 1 minute. Each alarm has its own.
 
-**Can I wake up to my own music?** Yes. Open the alarm, tap Sound, then Choose from Music or Choose from Files, and slide to the part you want. An iPhone alarm holds up to 29 seconds of sound, which plays over and over. Songs you bought or synced work, and so do audio files such as MP3s. Songs from an Apple Music or Spotify subscription are copy-protected, and iOS doesn't let other apps use them.
+**Can I wake up to my own music?** Yes. Open the alarm, tap Sound, then Choose from Music or Choose from Files, and slide to the part you want. An iPhone alarm holds up to 29 seconds of sound, which plays over and over. Choose from Music lists the songs on this iPhone that work: ones you bought or synced. If it finds none, pick an audio file, such as an MP3, with Choose from Files. Songs from an Apple Music or Spotify subscription are copy-protected, and iOS doesn't let other apps use them.
 
 **I bought the unlock on another iPhone.** Tap the gear on the first screen, then Restore purchase.
 

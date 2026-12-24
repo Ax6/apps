@@ -24,7 +24,7 @@ If you set an alarm to ring before calendar events, Brrring reads the titles and
 
 ## Your music
 
-If you pick a song or an audio file as an alarm's sound, Brrring keeps a copy of the part you chose, up to 29 seconds, with the track's name. It's stored in the app on your iPhone and isn't sent anywhere. Swipe the track left on the Sound page to delete it. Brrring asks for your music library only when you tap Choose from Music, and reads only the song you pick. Choosing from Files needs no permission.
+If you pick a song or an audio file as an alarm's sound, Brrring keeps a copy of the part you chose, up to 29 seconds, with the track's name. It's stored in the app on your iPhone and isn't sent anywhere. Swipe the track left on the Sound page to delete it. Brrring asks for your music library only when you tap Choose from Music. It lists the songs on your iPhone there so you can pick one, keeps no list of them, and copies only the part you choose. Choosing from Files needs no permission.
 
 ## Notifications
 
